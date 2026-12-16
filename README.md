@@ -3,7 +3,7 @@
 # ⚔️ YASER HUSEN ⚔️
 ### 🧠 AI-Inspired Full-Stack Engineer • ML Systems Architect 🧠
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+AI+systems+from+first+principles+🔥;Full-Stack+Dev+%7C+ML+Builder+%7C+Researcher;CS+Student+→+Engineer+→+Architect+🚀)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+AI+systems+from+first+principles+🔥;Full-Stack+Dev+%7C+ML+Builder+%7C+Researcher;Student+→+Engineer+→+Architect+🚀)
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Now-00F7FF?style=for-the-badge)](https://yaser2532.github.io/yaser-husen-main-port/)
 ![Location](https://img.shields.io/badge/📍_Tamil_Nadu-India-orange?style=for-the-badge)
@@ -77,7 +77,7 @@ Progress bars show where I am **right now**, and they only go one way. 📈
 🔬 AI Research Writing        █████████░░░  in progress
 ⚡ Local LLM Optimization     ██████████░░  in progress
 🏗️ System Design at Scale     █████████░░░  in progress
-🔐 Security Engineering       █████░░░░░░░  in progress
+🔐 Security Engineering       ██████░░░░░░  in progress
 ```
 
 📅 **12-month self-upgrade plan**, 5 hrs/day, aiming for top-tier technical skills.
@@ -88,10 +88,10 @@ Progress bars show where I am **right now**, and they only go one way. 📈
 ## 🎯 MISSION
 
 ```diff
-+ Become a world-class AI systems architect
-+ Ship original research, not just copies of it
-+ Build products that solve real problems in my community
-+ Keep learning every single day
++ Become a world-class AI systems architect.
++ Ship original research, not just iterations of an existing concepts.
++ Build products that solve real problems in my community.
++ Keep learning every single day.
 ```
 
 ---
